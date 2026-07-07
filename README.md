@@ -39,6 +39,12 @@ npm run build
 
 Load the extension in Chrome:
 
+
+Current Status:
+Architecture and agent scaffolding prototype.
+Core multi-agent system, event bus, MCP integrations, and interfaces implemented.
+Chrome extension UI and production deployment are future work.
+
 1. Open chrome://extensions
 2. Enable Developer Mode
 3. Click Load unpacked
